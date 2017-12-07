@@ -36,7 +36,7 @@ Welcome to the liushoukai.github.io wiki!
     {{/each}}
 </script>
 ```
-``js
+```js
 // 初始化表格组件
 var dataGrid = GOP.dataGrid('/newProject/all/listNewProject.do', {}, $('#tableGrid'));
 // 手工重新载入表格数据
